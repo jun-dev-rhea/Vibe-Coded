@@ -1,0 +1,293 @@
+{
+  "movies": [
+    {
+      "id": 1,
+      "title": "John Wick",
+      "release_date": "2014-10-24",
+      "overview": "An ex-hitman comes out of retirement to track down the gangsters that took everything from him.",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "runtime": 101,
+      "rating": 7.4,
+      "vote_count": 300000,
+      "director": "Chad Stahelski",
+      "cast": [
+        "Keanu Reeves",
+        "Michael Nyqvist",
+        "Alfie Allen"
+      ],
+      "language": "English",
+      "poster_url": "https://assets.fanart.tv/fanart/john-wick-5cdaceaf4e0a7.jpg",
+      "backdrop_url": "https://via.placeholder.com/1280x720?text=John+Wick+Backdrop",
+      "trailer_url": "https://www.youtube.com/watch?v=2AUmvWm5ZDQ",
+      "imdb_id": "tt2911666"
+    },
+    {
+      "id": 2,
+      "title": "The Matrix",
+      "release_date": "1999-03-31",
+      "overview": "A computer hacker learns from mysterious rebels about the true nature of his reality and his role in the war against its controllers.",
+      "genres": [
+        "Action",
+        "Science Fiction"
+      ],
+      "runtime": 136,
+      "rating": 8.7,
+      "vote_count": 1700000,
+      "director": "Lana Wachowski, Lilly Wachowski",
+      "cast": [
+        "Keanu Reeves",
+        "Laurence Fishburne",
+        "Carrie-Anne Moss"
+      ],
+      "language": "English",
+      "poster_url": "https://assets.fanart.tv/fanart/the-matrix-53b1a283180a1.jpg",
+      "backdrop_url": "https://via.placeholder.com/1280x720?text=The+Matrix+Backdrop",
+      "trailer_url": "https://www.youtube.com/watch?v=vKQi3bBA1y8",
+      "imdb_id": "tt0133093"
+    },
+    {
+      "id": 3,
+      "title": "Speed",
+      "release_date": "1994-06-10",
+      "overview": "A young police officer must prevent a bomb exploding aboard a city bus by keeping its speed above 50 mph.",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "runtime": 116,
+      "rating": 7.2,
+      "vote_count": 150000,
+      "director": "Jan de Bont",
+      "cast": [
+        "Keanu Reeves",
+        "Sandra Bullock",
+        "Dennis Hopper"
+      ],
+      "language": "English",
+      "poster_url": "https://assets.fanart.tv/fanart/speed-55b6708655297.jpg",
+      "backdrop_url": "https://via.placeholder.com/1280x720?text=Speed+Backdrop",
+      "trailer_url": "https://www.youtube.com/watch?v=8YH9eH6Qzq4",
+      "imdb_id": "tt0111257"
+    },
+    {
+      "id": 4,
+      "title": "Inception",
+      "release_date": "2010-07-16",
+      "overview": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a CEO.",
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "runtime": 148,
+      "rating": 8.8,
+      "vote_count": 2300000,
+      "director": "Christopher Nolan",
+      "cast": [
+        "Leonardo DiCaprio",
+        "Joseph Gordon-Levitt",
+        "Elliot Page"
+      ],
+      "language": "English",
+      "poster_url": "https://assets.fanart.tv/fanart/inception-52df821bd2a9f.jpg",
+      "backdrop_url": "https://via.placeholder.com/1280x720?text=Inception+Backdrop",
+      "trailer_url": "https://www.youtube.com/watch?v=8hP9D6kZseM",
+      "imdb_id": "tt1375666"
+    },
+    {
+      "id": 5,
+      "title": "Interstellar",
+      "release_date": "2014-11-07",
+      "overview": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Science Fiction"
+      ],
+      "runtime": 169,
+      "rating": 8.6,
+      "vote_count": 1700000,
+      "director": "Christopher Nolan",
+      "cast": [
+        "Matthew McConaughey",
+        "Anne Hathaway",
+        "Jessica Chastain"
+      ],
+      "language": "English",
+      "poster_url": "https://assets.fanart.tv/fanart/interstellar-550825f7cc108.jpg",
+      "backdrop_url": "https://via.placeholder.com/1280x720?text=Interstellar+Backdrop",
+      "trailer_url": "https://www.youtube.com/watch?v=zSWdZVtXT7E",
+      "imdb_id": "tt0816692"
+    },
+    {
+      "id": 6,
+      "title": "The Godfather",
+      "release_date": "1972-03-24",
+      "overview": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "runtime": 175,
+      "rating": 9.2,
+      "vote_count": 1600000,
+      "director": "Francis Ford Coppola",
+      "cast": [
+        "Marlon Brando",
+        "Al Pacino",
+        "James Caan"
+      ],
+      "language": "English",
+      "poster_url": "https://assets.fanart.tv/fanart/the-godfather-54b308c393048.jpg",
+      "backdrop_url": "https://via.placeholder.com/1280x720?text=The+Godfather+Backdrop",
+      "trailer_url": "https://www.youtube.com/watch?v=sY1S34973zA",
+      "imdb_id": "tt0068646"
+    },
+    {
+      "id": 7,
+      "title": "Pulp Fiction",
+      "release_date": "1994-10-14",
+      "overview": "The lives of two mob hitmen, a boxer, a gangster's wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "runtime": 154,
+      "rating": 8.9,
+      "vote_count": 1900000,
+      "director": "Quentin Tarantino",
+      "cast": [
+        "John Travolta",
+        "Uma Thurman",
+        "Samuel L. Jackson"
+      ],
+      "language": "English",
+      "poster_url": "https://assets.fanart.tv/fanart/pulp-fiction-5229c921ab881.jpg",
+      "backdrop_url": "https://via.placeholder.com/1280x720?text=Pulp+Fiction+Backdrop",
+      "trailer_url": "https://www.youtube.com/watch?v=s7EdQ4FqbhY",
+      "imdb_id": "tt0110912"
+    },
+    {
+      "id": 8,
+      "title": "The Shawshank Redemption",
+      "release_date": "1994-09-22",
+      "overview": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 142,
+      "rating": 9.3,
+      "vote_count": 2600000,
+      "director": "Frank Darabont",
+      "cast": [
+        "Tim Robbins",
+        "Morgan Freeman"
+      ],
+      "language": "English",
+      "poster_url": "https://assets.fanart.tv/fanart/the-shawshank-redemption-5321a6ee8e7e9.jpg",
+      "backdrop_url": "https://via.placeholder.com/1280x720?text=Shawshank+Backdrop",
+      "trailer_url": "https://www.youtube.com/watch?v=6hB3S9bIaco",
+      "imdb_id": "tt0111161"
+    },
+    {
+      "id": 9,
+      "title": "Fight Club",
+      "release_date": "1999-10-15",
+      "overview": "An insomniac office worker and a devil-may-care soap maker form an underground fight club that evolves into something much, much more.",
+      "genres": [
+        "Drama"
+      ],
+      "runtime": 139,
+      "rating": 8.8,
+      "vote_count": 1900000,
+      "director": "David Fincher",
+      "cast": [
+        "Brad Pitt",
+        "Edward Norton",
+        "Helena Bonham Carter"
+      ],
+      "language": "English",
+      "poster_url": "https://assets.fanart.tv/fanart/fight-club-522a5477c7bd3.jpg",
+      "backdrop_url": "https://via.placeholder.com/1280x720?text=Fight+Club+Backdrop",
+      "trailer_url": "https://www.youtube.com/watch?v=SUXWAEX2jlg",
+      "imdb_id": "tt0137523"
+    },
+    {
+      "id": 10,
+      "title": "The Dark Knight",
+      "release_date": "2008-07-18",
+      "overview": "When the menace known as the Joker emerges from his mysterious past, he wreaks havoc and chaos on the people of Gotham.",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "runtime": 152,
+      "rating": 9,
+      "vote_count": 2600000,
+      "director": "Christopher Nolan",
+      "cast": [
+        "Christian Bale",
+        "Heath Ledger",
+        "Aaron Eckhart"
+      ],
+      "language": "English",
+      "poster_url": "https://assets.fanart.tv/fanart/the-dark-knight-551465d577af5.jpg",
+      "backdrop_url": "https://via.placeholder.com/1280x720?text=Dark+Knight+Backdrop",
+      "trailer_url": "https://www.youtube.com/watch?v=EXeTwQWrcwY",
+      "imdb_id": "tt0468569"
+    },
+    {
+      "id": 11,
+      "title": "Forrest Gump",
+      "release_date": "1994-07-06",
+      "overview": "The presidencies of Kennedy and Johnson, the Vietnam War, the Watergate scandal and other history unfold through the perspective of an Alabama man with an IQ of 75.",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "runtime": 142,
+      "rating": 8.8,
+      "vote_count": 1900000,
+      "director": "Robert Zemeckis",
+      "cast": [
+        "Tom Hanks",
+        "Robin Wright",
+        "Gary Sinise"
+      ],
+      "language": "English",
+      "poster_url": "https://assets.fanart.tv/fanart/forrest-gump-52196a490f738.jpg",
+      "backdrop_url": "https://via.placeholder.com/1280x720?text=Forrest+Gump+Backdrop",
+      "trailer_url": "https://www.youtube.com/watch?v=bLvqoHBptjg",
+      "imdb_id": "tt0109830"
+    },
+    {
+      "id": 12,
+      "title": "The Lion King",
+      "release_date": "1994-06-24",
+      "overview": "Lion prince Simba and his father are targeted by his bitter uncle, who wants to ascend the throne himself.",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Family"
+      ],
+      "runtime": 88,
+      "rating": 8.5,
+      "vote_count": 1000000,
+      "director": "Roger Allers, Rob Minkoff",
+      "cast": [
+        "Matthew Broderick",
+        "Jeremy Irons",
+        "James Earl Jones"
+      ],
+      "language": "English",
+      "poster_url": "https://assets.fanart.tv/fanart/the-lion-king-524fb69e8af5b.jpg",
+      "backdrop_url": "https://via.placeholder.com/1280x720?text=Lion+King+Backdrop",
+      "trailer_url": "https://www.youtube.com/watch?v=4sj1MT05lAA",
+      "imdb_id": "tt0110357"
+    }
+  ]
+}
